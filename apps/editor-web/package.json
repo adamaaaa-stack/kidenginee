@@ -1,5 +1,11 @@
 {
   "name": "@kidenginee/editor-web",
   "version": "0.0.1",
-  "private": true
+  "private": true,
+  "scripts": {
+    "dev": "esbuild src/main.ts --bundle --outfile=dist/app.js --watch --servedir=."
+  },
+  "devDependencies": {
+    "esbuild": "latest"
+  }
 }
